@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0541-reverse-string-ii) |
 | [0796-rotate-string](https://github.com/Shreya08-01/LEET-CODE/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/Shreya08-01/LEET-CODE/tree/master/0804-unique-morse-code-words) |
+| [0824-goat-latin](https://github.com/Shreya08-01/LEET-CODE/tree/master/0824-goat-latin) |
 ## Stack
 |  |
 | ------- |
