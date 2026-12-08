@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Shreya08-01/LEET-CODE/tree/master/0746-min-cost-climbing-stairs) |
 | [0766-toeplitz-matrix](https://github.com/Shreya08-01/LEET-CODE/tree/master/0766-toeplitz-matrix) |
 | [0804-unique-morse-code-words](https://github.com/Shreya08-01/LEET-CODE/tree/master/0804-unique-morse-code-words) |
+| [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
 | [1480-running-sum-of-1d-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Shreya08-01/LEET-CODE/tree/master/1672-richest-customer-wealth) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shreya08-01/LEET-CODE/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0661-image-smoother](https://github.com/Shreya08-01/LEET-CODE/tree/master/0661-image-smoother) |
 | [0733-flood-fill](https://github.com/Shreya08-01/LEET-CODE/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/Shreya08-01/LEET-CODE/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
 | [1672-richest-customer-wealth](https://github.com/Shreya08-01/LEET-CODE/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/Shreya08-01/LEET-CODE/tree/master/0495-teemo-attacking) |
 | [0566-reshape-the-matrix](https://github.com/Shreya08-01/LEET-CODE/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/Shreya08-01/LEET-CODE/tree/master/0682-baseball-game) |
+| [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -263,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0476-number-complement](https://github.com/Shreya08-01/LEET-CODE/tree/master/0476-number-complement) |
 | [0645-set-mismatch](https://github.com/Shreya08-01/LEET-CODE/tree/master/0645-set-mismatch) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Shreya08-01/LEET-CODE/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
 ## Greedy
 |  |
 | ------- |
@@ -296,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/Shreya08-01/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0541-reverse-string-ii) |
+| [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
 ## Quicksort
 |  |
 | ------- |
