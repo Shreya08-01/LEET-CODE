@@ -169,12 +169,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/Shreya08-01/LEET-CODE/tree/master/0804-unique-morse-code-words) |
 | [0824-goat-latin](https://github.com/Shreya08-01/LEET-CODE/tree/master/0824-goat-latin) |
 | [0942-di-string-match](https://github.com/Shreya08-01/LEET-CODE/tree/master/0942-di-string-match) |
+| [1021-remove-outermost-parentheses](https://github.com/Shreya08-01/LEET-CODE/tree/master/1021-remove-outermost-parentheses) |
 ## Stack
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/Shreya08-01/LEET-CODE/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Shreya08-01/LEET-CODE/tree/master/0682-baseball-game) |
+| [1021-remove-outermost-parentheses](https://github.com/Shreya08-01/LEET-CODE/tree/master/1021-remove-outermost-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Shreya08-01/LEET-CODE/tree/master/0022-generate-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/Shreya08-01/LEET-CODE/tree/master/1021-remove-outermost-parentheses) |
 ## Design
 |  |
 | ------- |
