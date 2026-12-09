@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/Shreya08-01/LEET-CODE/tree/master/0190-reverse-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Shreya08-01/LEET-CODE/tree/master/0287-find-the-duplicate-number) |
+| [0401-binary-watch](https://github.com/Shreya08-01/LEET-CODE/tree/master/0401-binary-watch) |
 | [0461-hamming-distance](https://github.com/Shreya08-01/LEET-CODE/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Shreya08-01/LEET-CODE/tree/master/0476-number-complement) |
 | [0645-set-mismatch](https://github.com/Shreya08-01/LEET-CODE/tree/master/0645-set-mismatch) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Shreya08-01/LEET-CODE/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Shreya08-01/LEET-CODE/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0090-subsets-ii) |
+| [0401-binary-watch](https://github.com/Shreya08-01/LEET-CODE/tree/master/0401-binary-watch) |
 ## Merge Sort
 |  |
 | ------- |
