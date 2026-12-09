@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
 | [0942-di-string-match](https://github.com/Shreya08-01/LEET-CODE/tree/master/0942-di-string-match) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1002-find-common-characters](https://github.com/Shreya08-01/LEET-CODE/tree/master/1002-find-common-characters) |
 | [1480-running-sum-of-1d-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Shreya08-01/LEET-CODE/tree/master/1672-richest-customer-wealth) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shreya08-01/LEET-CODE/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/Shreya08-01/LEET-CODE/tree/master/0706-design-hashmap) |
 | [0804-unique-morse-code-words](https://github.com/Shreya08-01/LEET-CODE/tree/master/0804-unique-morse-code-words) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1002-find-common-characters](https://github.com/Shreya08-01/LEET-CODE/tree/master/1002-find-common-characters) |
 ## String
 |  |
 | ------- |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/Shreya08-01/LEET-CODE/tree/master/0804-unique-morse-code-words) |
 | [0824-goat-latin](https://github.com/Shreya08-01/LEET-CODE/tree/master/0824-goat-latin) |
 | [0942-di-string-match](https://github.com/Shreya08-01/LEET-CODE/tree/master/0942-di-string-match) |
+| [1002-find-common-characters](https://github.com/Shreya08-01/LEET-CODE/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/Shreya08-01/LEET-CODE/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/Shreya08-01/LEET-CODE/tree/master/1108-defanging-an-ip-address) |
 ## Stack
