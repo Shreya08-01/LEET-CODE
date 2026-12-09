@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0110-balanced-binary-tree) |
+| [0938-range-sum-of-bst](https://github.com/Shreya08-01/LEET-CODE/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0110-balanced-binary-tree) |
 | [0463-island-perimeter](https://github.com/Shreya08-01/LEET-CODE/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Shreya08-01/LEET-CODE/tree/master/0733-flood-fill) |
+| [0938-range-sum-of-bst](https://github.com/Shreya08-01/LEET-CODE/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0110-balanced-binary-tree) |
+| [0938-range-sum-of-bst](https://github.com/Shreya08-01/LEET-CODE/tree/master/0938-range-sum-of-bst) |
 ## Matrix
 |  |
 | ------- |
@@ -442,4 +445,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Shreya08-01/LEET-CODE/tree/master/0796-rotate-string) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0938-range-sum-of-bst](https://github.com/Shreya08-01/LEET-CODE/tree/master/0938-range-sum-of-bst) |
 <!---LeetCode Topics End-->
