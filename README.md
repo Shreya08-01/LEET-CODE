@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0598-range-addition-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shreya08-01/LEET-CODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Shreya08-01/LEET-CODE/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [1103-distribute-candies-to-people](https://github.com/Shreya08-01/LEET-CODE/tree/master/1103-distribute-candies-to-people) |
 ## Recursion
 |  |
 | ------- |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/Shreya08-01/LEET-CODE/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/Shreya08-01/LEET-CODE/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
+| [1103-distribute-candies-to-people](https://github.com/Shreya08-01/LEET-CODE/tree/master/1103-distribute-candies-to-people) |
 ## Dynamic Programming
 |  |
 | ------- |
