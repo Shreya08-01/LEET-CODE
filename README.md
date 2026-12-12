@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0110-balanced-binary-tree) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0938-range-sum-of-bst](https://github.com/Shreya08-01/LEET-CODE/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Shreya08-01/LEET-CODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0110-balanced-binary-tree) |
 | [0463-island-perimeter](https://github.com/Shreya08-01/LEET-CODE/tree/master/0463-island-perimeter) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0733-flood-fill](https://github.com/Shreya08-01/LEET-CODE/tree/master/0733-flood-fill) |
 | [0938-range-sum-of-bst](https://github.com/Shreya08-01/LEET-CODE/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/Shreya08-01/LEET-CODE/tree/master/0463-island-perimeter) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/Shreya08-01/LEET-CODE/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0733-flood-fill](https://github.com/Shreya08-01/LEET-CODE/tree/master/0733-flood-fill) |
 ## Monotonic Stack
 |  |
