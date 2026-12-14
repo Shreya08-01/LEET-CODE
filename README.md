@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/Shreya08-01/LEET-CODE/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/Shreya08-01/LEET-CODE/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Shreya08-01/LEET-CODE/tree/master/0171-excel-sheet-column-number) |
+| [0415-add-strings](https://github.com/Shreya08-01/LEET-CODE/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/Shreya08-01/LEET-CODE/tree/master/0441-arranging-coins) |
 | [0492-construct-the-rectangle](https://github.com/Shreya08-01/LEET-CODE/tree/master/0492-construct-the-rectangle) |
 | [0598-range-addition-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0598-range-addition-ii) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Shreya08-01/LEET-CODE/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shreya08-01/LEET-CODE/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shreya08-01/LEET-CODE/tree/master/0387-first-unique-character-in-a-string) |
+| [0415-add-strings](https://github.com/Shreya08-01/LEET-CODE/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/Shreya08-01/LEET-CODE/tree/master/0541-reverse-string-ii) |
 | [0657-robot-return-to-origin](https://github.com/Shreya08-01/LEET-CODE/tree/master/0657-robot-return-to-origin) |
 | [0796-rotate-string](https://github.com/Shreya08-01/LEET-CODE/tree/master/0796-rotate-string) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shreya08-01/LEET-CODE/tree/master/0054-spiral-matrix) |
+| [0415-add-strings](https://github.com/Shreya08-01/LEET-CODE/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/Shreya08-01/LEET-CODE/tree/master/0495-teemo-attacking) |
 | [0566-reshape-the-matrix](https://github.com/Shreya08-01/LEET-CODE/tree/master/0566-reshape-the-matrix) |
 | [0657-robot-return-to-origin](https://github.com/Shreya08-01/LEET-CODE/tree/master/0657-robot-return-to-origin) |
