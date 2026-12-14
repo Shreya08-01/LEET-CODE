@@ -1,0 +1,10 @@
+class Solution(object):
+    def countDigits(self, num):
+        count=0
+        temp=num
+        while temp>0:
+            digit=temp%10
+            if digit!=0 and num%digit==0:
+                count+=1
+            temp=temp//10
+        return count
