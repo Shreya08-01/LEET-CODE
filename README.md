@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Shreya08-01/LEET-CODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Shreya08-01/LEET-CODE/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0812-largest-triangle-area](https://github.com/Shreya08-01/LEET-CODE/tree/master/0812-largest-triangle-area) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Shreya08-01/LEET-CODE/tree/master/0883-projection-area-of-3d-shapes) |
 | [1103-distribute-candies-to-people](https://github.com/Shreya08-01/LEET-CODE/tree/master/1103-distribute-candies-to-people) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shreya08-01/LEET-CODE/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Shreya08-01/LEET-CODE/tree/master/1266-minimum-time-visiting-all-points) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/Shreya08-01/LEET-CODE/tree/master/0804-unique-morse-code-words) |
 | [0812-largest-triangle-area](https://github.com/Shreya08-01/LEET-CODE/tree/master/0812-largest-triangle-area) |
 | [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Shreya08-01/LEET-CODE/tree/master/0883-projection-area-of-3d-shapes) |
 | [0942-di-string-match](https://github.com/Shreya08-01/LEET-CODE/tree/master/0942-di-string-match) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1002-find-common-characters](https://github.com/Shreya08-01/LEET-CODE/tree/master/1002-find-common-characters) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Shreya08-01/LEET-CODE/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/Shreya08-01/LEET-CODE/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/Shreya08-01/LEET-CODE/tree/master/0832-flipping-an-image) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Shreya08-01/LEET-CODE/tree/master/0883-projection-area-of-3d-shapes) |
 | [1672-richest-customer-wealth](https://github.com/Shreya08-01/LEET-CODE/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
@@ -489,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Shreya08-01/LEET-CODE/tree/master/0812-largest-triangle-area) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Shreya08-01/LEET-CODE/tree/master/0883-projection-area-of-3d-shapes) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Shreya08-01/LEET-CODE/tree/master/1266-minimum-time-visiting-all-points) |
 ## Polygons
 |  |
