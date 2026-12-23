@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1030-matrix-cells-in-distance-order](https://github.com/Shreya08-01/LEET-CODE/tree/master/1030-matrix-cells-in-distance-order) |
 | [1103-distribute-candies-to-people](https://github.com/Shreya08-01/LEET-CODE/tree/master/1103-distribute-candies-to-people) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shreya08-01/LEET-CODE/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/Shreya08-01/LEET-CODE/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Shreya08-01/LEET-CODE/tree/master/1266-minimum-time-visiting-all-points) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Shreya08-01/LEET-CODE/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shreya08-01/LEET-CODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1030-matrix-cells-in-distance-order](https://github.com/Shreya08-01/LEET-CODE/tree/master/1030-matrix-cells-in-distance-order) |
 | [1207-unique-number-of-occurrences](https://github.com/Shreya08-01/LEET-CODE/tree/master/1207-unique-number-of-occurrences) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shreya08-01/LEET-CODE/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/Shreya08-01/LEET-CODE/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Shreya08-01/LEET-CODE/tree/master/1266-minimum-time-visiting-all-points) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shreya08-01/LEET-CODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/1480-running-sum-of-1d-array) |
@@ -515,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0883-projection-area-of-3d-shapes](https://github.com/Shreya08-01/LEET-CODE/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/Shreya08-01/LEET-CODE/tree/master/0892-surface-area-of-3d-shapes) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Shreya08-01/LEET-CODE/tree/master/1030-matrix-cells-in-distance-order) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/Shreya08-01/LEET-CODE/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Shreya08-01/LEET-CODE/tree/master/1266-minimum-time-visiting-all-points) |
 ## Polygons
 |  |
