@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/1486-xor-operation-in-an-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Shreya08-01/LEET-CODE/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Shreya08-01/LEET-CODE/tree/master/1716-calculate-money-in-leetcode-bank) |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Shreya08-01/LEET-CODE/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Shreya08-01/LEET-CODE/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Shreya08-01/LEET-CODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2485-find-the-pivot-integer](https://github.com/Shreya08-01/LEET-CODE/tree/master/2485-find-the-pivot-integer) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Shreya08-01/LEET-CODE/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1002-find-common-characters](https://github.com/Shreya08-01/LEET-CODE/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/Shreya08-01/LEET-CODE/tree/master/1207-unique-number-of-occurrences) |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Shreya08-01/LEET-CODE/tree/master/1742-maximum-number-of-balls-in-a-box) |
 ## String
 |  |
 | ------- |
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Shreya08-01/LEET-CODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/Shreya08-01/LEET-CODE/tree/master/0594-longest-harmonious-subsequence) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Shreya08-01/LEET-CODE/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Shreya08-01/LEET-CODE/tree/master/1742-maximum-number-of-balls-in-a-box) |
 ## Enumeration
 |  |
 | ------- |
